@@ -1,0 +1,14 @@
+@{
+    ViewData["Title"] = "Produkter";
+}
+
+@model IEnumerable<Product>
+
+<h1>Produkter</h1>
+
+<div class="product-grid">
+    @foreach (var product in Model)
+    {
+        <partial name="_ProductListItem" model="product" />
+    }
+</div>
