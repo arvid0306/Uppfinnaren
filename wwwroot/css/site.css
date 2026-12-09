@@ -1,3 +1,4 @@
+/*Dessa två klasser sätter bakgrundsfärgen på div-taggar med samma klassnamn*/
 .background-color-F7F3ED {
   background-color: #F7F3ED;
 }
@@ -6,6 +7,7 @@
   background-color: #294936;
 }
 
+/*Ställer in grundvärden för sidan*/
 html {
   font-size: 14px;
   position: relative;
@@ -14,6 +16,7 @@ html {
   background-color: #294936;
 }
 
+/*Ändrar grundvärden för innehållet i bodyn samt bodyns bakgrundfärg och storlek*/
 body {
   color: #22201D;
   min-height: 100vh;
@@ -24,6 +27,7 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+/*Ändrar utseende och storlek för div-taggen som innehåller main och header*/
 .body-div {
   flex: 1;
   width: 100%;
@@ -56,19 +60,64 @@ nav {
   max-width: 200px;
 }
 
+/*Klass för hamburgaremenyn som finns i mobilläge för att expandera valen i menyn*/
 .accordion {
-  background-color: #F7F3ED;
+  width: 50px;
+  height: 50px;
+  margin: 12px auto 0;
+  border: 0;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  cursor: pointer;
+}
+
+/*Utseende för strecken i hamburgaremenyn som består av spantaggar*/
+.accordion span {
   display: block;
-  margin: 20px auto 0;
-  border: 0px;
+  width: 35px;
+  height: 4px;
+  border-radius: 8px;
+  background-color: #294936;
+  transition: 0.3s ease;
 }
 
-.accordion img {
-  max-width: 40px;
-  height: auto;
-
+/*Ändrar den mellersta span-taggen till orange istället för att få snyggare design*/
+.accordion span:nth-child(2) {
+  background-color: #B87333;
 }
 
+
+/*Invertar färgerna i hamgurgaremenyn när man hovra på den*/
+/*FRÅN HÄR*/
+.accordion:hover span {
+  background-color: #B87333; 
+}
+
+.accordion:hover span:nth-child(2) {
+  background-color: #294936;
+}
+/*TILL HÄR*/
+
+
+/*Roterar första strecket 45 grader samt förflyttar den så den centrerar mot krysset som skapas*/
+.accordion.active span:nth-child(1) {
+  transform: translateY(10px) rotate(45deg);
+}
+
+/*Gör mellersta strecket till osynligt för att inte vara i vägen för krysset som skapas*/
+.accordion.active span:nth-child(2) {
+  opacity: 0;
+}
+
+/*Roterar tredje strecket -45 grader samt förflyttar den så den centrerar mot krysset som skapas*/
+.accordion.active span:nth-child(3) {
+  transform: translateY(-10px) rotate(-45deg);
+}
+
+/*Sätter höjden på panelen till 0 samt lägger till en transition för när höjden ändras (ändras med Javascript)*/
 .panel {
   max-height: 0;
   overflow: hidden;
@@ -89,7 +138,7 @@ nav ul {
   list-style: none;
 }
 
-
+/*Ändrar utseendet på alla val i menyn samt lägger till en transition för förändringarna som sker vid hover*/
 nav ul li a {
   display: block;
   width: 250px;
@@ -117,6 +166,7 @@ h1 {
   font-size: 3rem;
 }
 
+/*Ändrar layouten för innehållet i div-taggen som håller i allt som finns i main på startsidan*/
 .home-main {
   display: flex;
   flex-direction: column;
@@ -134,6 +184,7 @@ h1 {
   border-radius: 16px;
 }
 
+/*Gör produktsidan till en grid med produkterna*/
 .product-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -144,6 +195,7 @@ h1 {
   width: 100%;
   height: 225px;
   padding-top: 20px;
+  border: 1px solid #E8DCC8;
   border-radius: 16px;
   background-color: #E8DCC8;
 
@@ -152,6 +204,7 @@ h1 {
 
 .product-card:hover {
   background-color: #F7F3ED;
+  border: 1px solid #3B2416;
 }
 
 .product {
@@ -161,21 +214,70 @@ h1 {
   text-align: center;
 }
 
+/*Ändrar varje produkts bild till 1/1 ratio samt att den fyller ut hela sitt utrymme*/
 .product img {
   justify-self: center;
   width: 150px;
   height: auto;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
 }
 
 .product p {
-  margin-top: 50px;
+  margin-top: 25px;
   font-size: 2rem;
   font-weight: 600;
   color: #3B2416;
 }
 
+/*Ändrar layouten för länken som tar användaren tillbaka till produktsidan
+  Länken innehåller 4 span-taggar som senare skapar en tillbakapil när man hovrar över den*/
+.to-product-button {
+  position: relative;
+  display: inline-flex;
+  width: 70px;
+  height: 40px;
+  align-items: center;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/*Ändrar utseendet för varje sträck i "knappen" som tillsammans bildar en pil*/
+.to-product-button span{
+  display: block;
+  background-color: #294936;
+  width: 20px;
+  height: 5px;
+  transition: 0.6s ease;
+}
+
+.to-product-button:hover span {
+  background-color: #B87333;
+}
+
+
+/*Koden nedanför skapar pilen*/
+/*FRÅN HÄR*/
+.to-product-button span:nth-child(2) {
+  border-radius: 0 8px 8px 0;
+}
+
+.to-product-button span:nth-child(3),
+.to-product-button span:nth-child(4) {
+  border-radius: 8px;
+}
+
+.to-product-button span:nth-child(3) {
+  transform: translateY(-7px) translateX(-36px) rotate(-45deg);
+}
+
+.to-product-button span:nth-child(4) {
+  transform: translateY(7px) translateX(-54px) rotate(45deg);
+}
+/*TILL HÄR*/
+
+
+/*Ändrar layout och storlek för div-taggen som håller all information på de enskilda produktsidorna*/
 .product-site {
   margin-top: 20px;
   display: flex;
@@ -184,13 +286,13 @@ h1 {
 
 .product-site p:first-of-type {
   margin-bottom: 0;
-  font-size: 3rem;
+  font-size: 2rem;
   font-weight: 600;
   color: #3B2416;
 }
 
 .product-site p {
-  font-size: 1.5rem;
+  font-size: 1rem;
 }
 
 .product-site img {
@@ -229,6 +331,7 @@ footer p {
     font-size: 16px;
   }
 
+  /*Ändrar layouten från en fallande lista till en liggande i navmenyn*/
   nav {
     flex-direction: row;
     align-items: center;
@@ -239,6 +342,7 @@ footer p {
     width: 25%;
   }
 
+  /*Tar bort hamburgaremenyn i storskärmsläge*/
   .accordion {
     display: none;
   }
@@ -269,9 +373,42 @@ footer p {
     width: 100%;
   }
 
+  /*Ändrar antalet produkter i bredd på produktsidan*/
   .product-grid {
     grid-template-columns: repeat(3, 1fr);
   }
+
+  .to-product-button {
+    margin: 100px 0 0 50px;
+  }
+
+  /*Denna kod ändrar så att tillbakapilen ser ut att ligga i en hög och att den byggs ihop när man hovrar på den*/
+  /*FRÅN HÄR*/
+  .to-product-button span:nth-child(2) {
+    transform: translateY(0px) translateX(-2px) rotate(27deg);
+  }
+
+  .to-product-button span:nth-child(3) {
+    transform: translateY(0px) translateX(-7px) rotate(113deg);
+  }
+
+  .to-product-button span:nth-child(4) {
+    transform: translateY(0px) translateX(-12px) rotate(20deg);
+  }
+
+  .to-product-button:hover span:nth-child(2) {
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+  }
+
+  .to-product-button:hover span:nth-child(3) {
+    transform: translateY(-7px) translateX(-36px) rotate(-45deg);
+  }
+
+  .to-product-button:hover span:nth-child(4) {
+    transform: translateY(7px) translateX(-54px) rotate(45deg);
+  }
+  /*TILL HÄR*/
+
 
   .product-site {
     padding: 0 5%;

@@ -1,5 +1,6 @@
-﻿<!DOCTYPE html>
-<html lang="en">
+﻿<!--HTML strukturen som används som layout på samtliga sidor-->
+<!DOCTYPE html>
+<html lang="sv">
 
 <head>
     <meta charset="UTF-8">
@@ -10,11 +11,14 @@
 </head>
 
 <body>
+    <!--Denna div-tagg används för att header och main delar vissa css egenskaper-->
     <div class="background-color-F7F3ED body-div">
         <header>
+            <!--Här hämtas innehållet för navmenyn och läggs in-->
             <partial name="_MainNav" />
         </header>
         <main>
+            <!--Här läggs varje sidas main-innehåll genom att anropa den sidans kontroller-->
             @RenderBody()
         </main>
     </div>

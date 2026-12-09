@@ -1,6 +1,15 @@
 @model Product
 
 <!--HTML strukturen på varje enskild produkts sida-->
+
+<!--Taggarna för att skapa pilen på produktsidan-->
+<a href="/product" class="to-product-button">
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+</a>
+<!--Innehållet för varje enskild produkt-->
 <div class="product-site">
     <img src="~/img/@(Model.ProductId).jpg" alt="En bild på @Model.Name">
     <p>@Model.Name</p>

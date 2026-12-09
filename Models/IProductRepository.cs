@@ -3,8 +3,12 @@ using Uppfinnaren.Controllers;
 
 namespace Uppfinnaren.Models;
 
+//Ett interface som säger till "subklasser" vad de ska innehålla
 public interface IProductRepository
 {
+    //En lista över alla produkter
     IEnumerable<Product> AllProducts { get; }
-    Product? GetProductById(string productNameId);
+
+    //En metod för att hitta en produkt med hjälp av produktens productId
+    Product? GetProductById(string productId);
 }

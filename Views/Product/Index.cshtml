@@ -4,8 +4,11 @@
 
 @model IEnumerable<Product>
 
+<!--HTML strukturen för indexsidan för produktsidan-->
 <h1>Produkter</h1>
 
+<!--En loop som skapar ett nytt HTML-block utifrån mallen _ProductListItem
+    innehållande varje produkt i listan över produkter-->
 <div class="product-grid">
     @foreach (var product in Model)
     {

@@ -4,6 +4,7 @@ using Uppfinnaren.Models;
 
 namespace Uppfinnaren.Controllers;
 
+//En kontroller som sköter förfrågningarna och hämtar den data och väljer den vy som ska visas på produktsidan
 public class ProductController : Controller
 {
 
@@ -14,10 +15,12 @@ public class ProductController : Controller
         _productRepository = productRepository;
     }
 
+    //Visar indexsidan med samtliga produkter
     public IActionResult Index()
     {
         return View(_productRepository.AllProducts);
     }
+    //Visar infosidan med den produkt vars id har anropats med från _ProductListItem.cshtml
     public IActionResult Info(string id)
     {
         var product = _productRepository.GetProductById(id);
