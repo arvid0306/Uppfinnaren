@@ -1,9 +1,11 @@
 @model Product
 
 <!--HTML strukturen för varje produkt på sidan för alla produkter-->
-<a href="Product/Info/@Model.ProductId">
-    <div class="product">
-        <img src="~/img/@(Model.ProductId).jpg" alt="En bild på @Model.Name">
-        <p>@Model.Name</p>
-    </div>
-</a>
+<div class="product-card">
+    <a href="Product/Info/@Model.ProductId">
+        <div class="product">
+            <img src="~/img/@(Model.ProductId).jpg" alt="En bild på @Model.Name">
+            <p>@Model.Name</p>
+        </div>
+    </a>
+</div>

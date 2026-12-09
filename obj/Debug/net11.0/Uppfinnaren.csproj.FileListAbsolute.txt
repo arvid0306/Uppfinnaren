@@ -33,7 +33,6 @@ C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Up
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\9i2upqpus6-{0}-tchfgznwy8-tchfgznwy8.gz
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\8w94jje1mz-{0}-z5fanp9uap-z5fanp9uap.gz
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\d6qxt95qe9-{0}-61n19gt1b8-61n19gt1b8.gz
-C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\vr22lp21r1-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\nk2457wcln-{0}-v1vy2to33n-v1vy2to33n.gz
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\3no1jkvtz4-{0}-ysew0n4kjn-ysew0n4kjn.gz
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\uewwyrsc6z-{0}-jzuf38xbvy-jzuf38xbvy.gz
@@ -49,4 +48,5 @@ C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Up
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\Uppfinnaren.genruntimeconfig.cache
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\ref\Uppfinnaren.dll
 C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\Uppfinna.7D158958.Up2Date
-C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\washf9jf51-{0}-z3k7rzz1fv-z3k7rzz1fv.gz
+C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\vr22lp21r1-{0}-2596nz2aw8-2596nz2aw8.gz
+C:\Users\ArvidJohansson\OneDrive - B2B Automation i Sverige AB\Dokument\Repos\Uppfinnaren1.0\obj\Debug\net11.0\compressed\washf9jf51-{0}-u2ag7xmhlr-u2ag7xmhlr.gz

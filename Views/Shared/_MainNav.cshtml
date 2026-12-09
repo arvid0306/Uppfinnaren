@@ -1,10 +1,16 @@
 <!--HTML strukturen för nav menyn som finns på alla sidor-->
 <div>
     <nav>
-        <ul>
-            <li><a href="/">Meny</a></li>
-            <li><a href="/Product">Produkter</a></li>
-            <li><a href="/Contact">Kontaktuppgifter</a></li>
-        </ul>
+        <div class="main-nav-logo-holder">
+            <a href="/" class="main-nav-logo"><img src="~/img/logotyp.png" alt="Kalles Uppfinnarverkstad logotyp"></a>
+        </div>
+        <button type="button" class="accordion"><img src="~/img/accordion.png" alt="Hamburgermeny"></button>
+        <div class="panel">
+            <ul>
+                <li><a href="/">Meny</a></li>
+                <li><a href="/Product">Produkter</a></li>
+                <li><a href="/Contact">Kontaktuppgifter</a></li>
+            </ul>
+        </div>
     </nav>
 </div>

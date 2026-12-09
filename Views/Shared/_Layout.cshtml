@@ -10,15 +10,20 @@
 </head>
 
 <body>
-    <header>
-        <partial name="_MainNav" />
-    </header>
-    <main>
-        @RenderBody()
-    </main>
-    <footer>
-        <p>Skapad av Arvid Johansson WU26</p>
-    </footer>
+    <div class="background-color-F7F3ED body-div">
+        <header>
+            <partial name="_MainNav" />
+        </header>
+        <main>
+            @RenderBody()
+        </main>
+    </div>
+    <div class="background-color-294936">
+        <footer>
+            <img src="~/img/kalle_silhouette.png" alt="Kalle arbetar">
+            <p>Skapad av Arvid Johansson WU26</p>
+        </footer>
+    </div>
 </body>
 
 </html>

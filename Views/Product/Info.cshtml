@@ -1,6 +1,8 @@
 @model Product
 
 <!--HTML strukturen på varje enskild produkts sida-->
-<img src="~/img/@(Model.ProductId).jpg" alt="En bild på @Model.Name">
-<p>@Model.Name</p>
-<p>@Model.Description</p>
+<div class="product-site">
+    <img src="~/img/@(Model.ProductId).jpg" alt="En bild på @Model.Name">
+    <p>@Model.Name</p>
+    <p>@Model.Description</p>
+</div>
