@@ -6,8 +6,11 @@ Detta är ett projekt skapat utifrån uppgiften "Uppfinnaren 1.0"
 ## Uppgiftsbeskrivning
 
 Uppgiften var att skapa en dynamisk webbapplikation med ASP.NET och designmönstret MVC.
+
 Denna webbapplikation skulle vara en sida åt en träslöjdslärare och uppfinnare som ville visa upp sina skapelser (alster) för allmänheten och, vid ett senare tillfälle, även utveckla applikationen så att det finns stöd för att kunna beställa.
+
 Själva skapelserna skulle vara hårdkodade men det skulle vara byggt så att man lätt i framtiden skulle kunna ändra dessa och även kunna byta system.
+
 Det skulle även finnas med en kontaktsida till kunden i fråga med statisk information.
 
 
@@ -16,15 +19,24 @@ Det skulle även finnas med en kontaktsida till kunden i fråga med statisk info
 Här nedan ser du kravlistan över uppgiften. De punkter jag anser mig har uppfylt är markerade med ett "@" i början:
 
 G Krav
+
 @ Lösningen ska bestå av en applikation skriven i C# som är körbar med .NET Core
+
 @ Applikationen använder ASP.NET för att starta en webbserver
+
 @ Applikationen ska vara vara strukturerad med designmönstret "Model, View, Controller" (MVC)
+
 @ En sida som går att besöka från webbservern visar uppfinnarens kontaktuppgifter.
+
 @ En sida som går att besöka från webbservern listar de skapelser (alster) som uppfinnaren vill visa upp (För betyget G kan denna sida vara hårdkokad).
 
+
 VG Krav
+
 @ Repot innehåller en tydlig README.md fil som beskriver ditt projekt samt hur det skall installeras och startas.
+
 @ Dom tillgängliga alstren är skapade med en lämplig datastruktur och används från en lämplig plats för att senare uppdatera programmet. Motivering och beskrivning för detta finns i README.md filen
+
 @ Tillsammans med projektet så skall du bifoga en skriftlig reflektion där du beskriver de val du har tagit under ditt arbete för att förbereda applikationen för vidare utveckling. Vilka problem du stött på och varför du har tagit de beslut du har tagit. 
 
 
@@ -44,8 +56,11 @@ Det tredje VG-kravet anser jag uppfylls dels genom avsnittet "####Motivering upp
 ## Reflektion
 
 Jag tycker att det har varit roligt att göra denna uppgift och ser fram emot att fortsätta jobba på den nästa vecka.
+
 Det har gått ganska så smidigt och relativt snabbt att skriva koden och få allt att fungera, detta gjorde att jag fick tid över att repetera lite CSS. En anledning till att det gick så pass snabbt och smidigt var för att jag skrev koden samtidigt som jag kollade på Jannes videor och jag upptäckte snabbt att jag kunde implementera ganska mycket av det han skrev till min egen kod.
+
 Jag kollade och skrev av Jannes kod under videornas gång fast i ett annat projekt (alltså inte i detta projekt). Sedan startade jag upp detta projekt och använde den andra koden som lite lathund och hjälpmedel för att skriva denna kod. På så sätt fick jag skriva snarlik kod två gånger och fick tänka igenom koden flera gånger istället för att jag skulle skrivit den själv direkt på en gång. Jag tycker att detta sättet var väldigt bra och gjorde det lätt för mig att slutföra uppgiften.
+
 Jag stötte på ett problem med att jag inte fick in produkterna på sidan och det berodde på att jag inte hade lagt in en ny dependency injection i Program.cs för mockrepositoryt så de hårdkodade produkterna nådde aldrig ProductController som sköter vad som visas på sidan.
 Förutom det stötte jag inte på några särskilda problem mer än felstavningar osv.
 
