@@ -1,9 +1,9 @@
-#Uppfinnaren
+# Uppfinnaren
 
 Detta är ett projekt skapat utifrån uppgiften "Uppfinnaren 1.0"
 
 
-##Uppgiftsbeskrivning
+## Uppgiftsbeskrivning
 
 Uppgiften var att skapa en dynamisk webbapplikation med ASP.NET och designmönstret MVC.
 Denna webbapplikation skulle vara en sida åt en träslöjdslärare och uppfinnare som ville visa upp sina skapelser (alster) för allmänheten och, vid ett senare tillfälle, även utveckla applikationen så att det finns stöd för att kunna beställa.
@@ -11,7 +11,7 @@ Själva skapelserna skulle vara hårdkodade men det skulle vara byggt så att ma
 Det skulle även finnas med en kontaktsida till kunden i fråga med statisk information.
 
 
-###Kravlista
+### Kravlista
 
 Här nedan ser du kravlistan över uppgiften. De punkter jag anser mig har uppfylt är markerade med ett "@" i början:
 
@@ -28,7 +28,7 @@ VG Krav
 @ Tillsammans med projektet så skall du bifoga en skriftlig reflektion där du beskriver de val du har tagit under ditt arbete för att förbereda applikationen för vidare utveckling. Vilka problem du stött på och varför du har tagit de beslut du har tagit. 
 
 
-####Motivering uppfyllda krav
+#### Motivering uppfyllda krav
 
 Jag anser att jag har löst alla G-krav och det tycker jag motiveras tydligt när man går igenom projektet och läser koden. Den innehåller allt för MVC, är skriven i C# och använder ASP.NET för att köra applikationen.
 
@@ -41,7 +41,7 @@ Det andra VG-kravet anser jag också är uppfyllt eftersom jag använder mig av 
 Det tredje VG-kravet anser jag uppfylls dels genom avsnittet "####Motivering uppfyllda krav" och dels genom avsnittet "##Reflektion".
 
 
-##Reflektion
+## Reflektion
 
 Jag tycker att det har varit roligt att göra denna uppgift och ser fram emot att fortsätta jobba på den nästa vecka.
 Det har gått ganska så smidigt och relativt snabbt att skriva koden och få allt att fungera, detta gjorde att jag fick tid över att repetera lite CSS. En anledning till att det gick så pass snabbt och smidigt var för att jag skrev koden samtidigt som jag kollade på Jannes videor och jag upptäckte snabbt att jag kunde implementera ganska mycket av det han skrev till min egen kod.
@@ -53,16 +53,17 @@ Jag känner att jag har förstått helheten en del och jag tyckte det var väldi
 Controller-delen känner jag mig också relativt säker på med det jag jobbat med dem.
 
 
-##Installera och starta projektet
+## Installera och starta projektet
 
 Här nedan kommer beskrivning för dels hur du installerar men också hur du startar projektet på din dator.
 
 
-###Installera projektet
+### Installera projektet
 
-För att installera projektet hämtar du ner mappen innehållandes alla filer från GitHub. Detta gör du genom att klicka på 
+För att installera projektet hämtar du ner mappen innehållandes alla filer från GitHub. Detta gör du genom att klicka på den gröna "Code" knappen uppe till höger och sedan på "Download ZIP" längst ner i listan.
+Efter det extraherar du allt innehåll från den nedladdade ZIP-filen. Därefter kan du antingen öppna filen med din kodredigerare och starta upp applikationen därifrån, eller lokalisera via din dators terminal till projektets rot-mapp.
 
-###Starta projektet
+### Starta projektet
 För att starta projektet lokaliserar du så att du står i projektets rotmapp. Sedan anger du dotnet run eller watch för att starta projektet. Run används för att starta upp och använda det och watch för att automatiskt uppdatera din lokala server vid varje förändring som sparas i projektet.
 
 För att starta
@@ -73,4 +74,9 @@ dotnet run
 För att starta med automatisk uppdatering
 ```bash
 dotnet watch
+```
+
+För att avsluta programmets körning
+```bash
+Ctrl + C
 ```
