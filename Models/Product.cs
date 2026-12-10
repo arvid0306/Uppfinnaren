@@ -2,7 +2,7 @@ using System;
 
 namespace Uppfinnaren.Models;
 
-//En klass för produkternas egenskaper
+//En klass för produkterna och dess egenskaper
 public class Product
 {
     public string ProductId { get; set; } = string.Empty;
