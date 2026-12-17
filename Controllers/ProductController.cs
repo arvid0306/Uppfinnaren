@@ -29,27 +29,10 @@ public class ProductController : Controller
         return View(product);
     }
 
-    //Visar kategorisidan för stolar
-    public IActionResult Chair()
+    //Visar kategorisidan för den kategori som matas in från länkarna i View/Product/Index.cshtml
+    public IActionResult Category(string id)
     {
-        return View(_productRepository.GetProductByCategory("Chair"));
-    }
-
-    //Visar kategorisidan för bord
-    public IActionResult Table()
-    {
-        return View(_productRepository.GetProductByCategory("Table"));
-    }
-
-    //Visar kategorisidan för förvaring
-    public IActionResult Storage()
-    {
-        return View(_productRepository.GetProductByCategory("Storage"));
-    }
-
-    //Visar kategorisidan för övrigt
-    public IActionResult Other()
-    {
-        return View(_productRepository.GetProductByCategory("Other"));
+        ViewData["Category"] = id;
+        return View(_productRepository.GetProductByCategory(id));
     }
 }
