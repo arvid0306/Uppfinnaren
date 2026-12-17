@@ -1,4 +1,5 @@
 using System;
+using System.Numerics;
 using Microsoft.AspNetCore.Mvc;
 using Uppfinnaren.Models;
 
@@ -25,5 +26,10 @@ public class ProductController : Controller
     {
         var product = _productRepository.GetProductById(id);
         return View(product);
+    }
+    //Visar kategorisidan för möbler
+    public IActionResult Chair()
+    {
+        return View(_productRepository.AllProducts);
     }
 }

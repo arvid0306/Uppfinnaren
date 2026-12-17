@@ -1,3 +1,4 @@
+using Microsoft.EntityFrameworkCore;
 using Uppfinnaren.Models;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -6,6 +7,9 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddScoped<IProductRepository, MockProductRepository>();
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+builder.Services.AddDbContext<AppDbContext>( options =>
+    options.UseInMemoryDatabase("webshop")
+);
 
 var app = builder.Build();
 
