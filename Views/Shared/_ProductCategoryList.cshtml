@@ -1,5 +1,8 @@
 <!--En loop som skapar ett nytt HTML-block utifrån mallen _ProductListItem
     innehållande varje produkt i listan över produkter-->
+
+@model IEnumerable<Product>
+
 <div class="product-grid">
     @foreach (var product in Model)
     {

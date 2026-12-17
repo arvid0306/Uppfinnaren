@@ -4,7 +4,7 @@ using Uppfinnaren.Models;
 var builder = WebApplication.CreateBuilder(args);
 
 //Anger att när någon ber om IProductRepository så ska MockProductRepository anges som repository
-builder.Services.AddScoped<IProductRepository, MockProductRepository>();
+builder.Services.AddScoped<IProductRepository, ProductRepository>();
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 builder.Services.AddDbContext<AppDbContext>( options =>

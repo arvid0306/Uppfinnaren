@@ -19,7 +19,7 @@ public class AppDbContext : DbContext
 
         modelBuilder.Entity<Product>().HasData(
             new Product { Name = "Ekpall", Description = "Detta är en ekpall gjord av björk. Väldigt unikt!", ProductId = "ekpall", Category = "Chair" },
-            new Product { Name = "Björkbord", Description = "Detta är ett bord gjort av björk.", ProductId = "bjorkbord", Category = "Tables" },
+            new Product { Name = "Björkbord", Description = "Detta är ett bord gjort av björk.", ProductId = "bjorkbord", Category = "Table" },
             new Product { Name = "Körsbärsstol", Description = "Detta är en körsbärsstol gjord av körsbärsträd. Luktar cherry!", ProductId = "korsbarsstol", Category = "Chair" },
             new Product { Name = "Bokbok", Description = "Detta är en bok gjord av bok. Förvirrande va?", ProductId = "bokbok", Category = "Other" },
             new Product { Name = "Bänk", Description = "Detta är en bänk gjord av tre stockar.", ProductId = "bank", Category = "Chair" },

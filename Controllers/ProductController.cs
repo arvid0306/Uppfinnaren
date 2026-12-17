@@ -21,15 +21,35 @@ public class ProductController : Controller
     {
         return View(_productRepository.AllProducts);
     }
+
     //Visar infosidan med den produkt vars id har anropats med från _ProductListItem.cshtml
     public IActionResult Info(string id)
     {
         var product = _productRepository.GetProductById(id);
         return View(product);
     }
-    //Visar kategorisidan för möbler
+
+    //Visar kategorisidan för stolar
     public IActionResult Chair()
     {
-        return View(_productRepository.AllProducts);
+        return View(_productRepository.GetProductByCategory("Chair"));
+    }
+
+    //Visar kategorisidan för bord
+    public IActionResult Table()
+    {
+        return View(_productRepository.GetProductByCategory("Table"));
+    }
+
+    //Visar kategorisidan för förvaring
+    public IActionResult Storage()
+    {
+        return View(_productRepository.GetProductByCategory("Storage"));
+    }
+
+    //Visar kategorisidan för övrigt
+    public IActionResult Other()
+    {
+        return View(_productRepository.GetProductByCategory("Other"));
     }
 }
