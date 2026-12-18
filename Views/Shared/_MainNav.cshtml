@@ -2,7 +2,7 @@
 <div>
     <nav>
         <div class="main-nav-logo-holder">
-            <a href="/" class="main-nav-logo"><img src="~/img/logotyp.png" alt="Kalles Uppfinnarverkstad logotyp"></a>
+            <a asp-controller="Home" asp-action="Index" class="main-nav-logo"><img src="~/img/logotyp.png" alt="Kalles Uppfinnarverkstad logotyp"></a>
         </div>
         <!--Här skapas hamburgaremenyns delar-->
         <button type="button" class="accordion">
@@ -13,9 +13,9 @@
         <!--Här ligger panelen som hamburgaremenyn döljer och visar eller som enbart visas i storskärmsläge-->
         <div class="panel">
             <ul>
-                <li><a href="/">Meny</a></li>
-                <li><a href="/Product">Produkter</a></li>
-                <li><a href="/Contact">Kontaktuppgifter</a></li>
+                <li><a asp-controller="Home" asp-action="Index">Meny</a></li>
+                <li><a asp-controller="Product" asp-action="Index">Produkter</a></li>
+                <li><a asp-controller="Contact" asp-action="Index">Kontaktuppgifter</a></li>
             </ul>
         </div>
     </nav>

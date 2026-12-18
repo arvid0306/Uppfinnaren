@@ -93,12 +93,13 @@ nav {
 /*Invertar färgerna i hamgurgaremenyn när man hovra på den*/
 /*FRÅN HÄR*/
 .accordion:hover span {
-  background-color: #B87333; 
+  background-color: #B87333;
 }
 
 .accordion:hover span:nth-child(2) {
   background-color: #294936;
 }
+
 /*TILL HÄR*/
 
 
@@ -184,10 +185,33 @@ h1 {
   border-radius: 16px;
 }
 
+.categories p,
+.categories a,
+.product-categories-back-to-index {
+  color: #3B2416;
+}
+
+.categories p,
+.product-categories-back-to-index {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.categories a {
+  font-size: 2rem;
+  margin-right: 10px;
+}
+
+.categories a:hover,
+.product-categories-back-to-index:hover {
+  color: #B87333;
+}
+
 /*Gör produktsidan till en grid med produkterna*/
 .product-grid {
+  margin-top: 20px;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(1, 1fr);
   gap: 24px;
 }
 
@@ -243,7 +267,7 @@ h1 {
 }
 
 /*Ändrar utseendet för varje sträck i "knappen" som tillsammans bildar en pil*/
-.to-product-button span{
+.to-product-button span {
   display: block;
   background-color: #294936;
   width: 20px;
@@ -274,6 +298,7 @@ h1 {
 .to-product-button span:nth-child(4) {
   transform: translateY(7px) translateX(-54px) rotate(45deg);
 }
+
 /*TILL HÄR*/
 
 
@@ -326,6 +351,14 @@ footer p {
   text-align: center;
 }
 
+@media (min-width: 500px) {
+
+  /*Ändrar antalet produkter i bredd på produktsidan*/
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (min-width: 768px) {
   html {
     font-size: 16px;
@@ -373,6 +406,10 @@ footer p {
     width: 100%;
   }
 
+  .categories a {
+    margin-right: 30px;
+  }
+
   /*Ändrar antalet produkter i bredd på produktsidan*/
   .product-grid {
     grid-template-columns: repeat(3, 1fr);
@@ -407,6 +444,7 @@ footer p {
   .to-product-button:hover span:nth-child(4) {
     transform: translateY(7px) translateX(-54px) rotate(45deg);
   }
+
   /*TILL HÄR*/
 
 

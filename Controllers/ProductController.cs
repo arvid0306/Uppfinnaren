@@ -26,13 +26,26 @@ public class ProductController : Controller
     public IActionResult Info(string id)
     {
         var product = _productRepository.GetProductById(id);
+
+        if (product == null)
+        {
+            Response.StatusCode = 404;
+        }
+        
         return View(product);
     }
 
     //Visar kategorisidan för den kategori som matas in från länkarna i View/Product/Index.cshtml
     public IActionResult Category(string id)
     {
+        var products = _productRepository.GetProductByCategory(id).ToList();
+
+        if (products.Count == 0)
+        {
+            Response.StatusCode = 404; 
+        }
+
         ViewData["Category"] = id;
-        return View(_productRepository.GetProductByCategory(id));
+        return View(products);
     }
 }

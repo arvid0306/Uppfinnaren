@@ -3,10 +3,11 @@ using Uppfinnaren.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
-//Anger att när någon ber om IProductRepository så ska MockProductRepository anges som repository
+//Anger att när någon ber om IProductRepository så ska ProductRepository anges som repository
 builder.Services.AddScoped<IProductRepository, ProductRepository>();
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+//Registrerar AppDbContext och konfigurerar en InMemory-databas med namnet "webshop"
 builder.Services.AddDbContext<AppDbContext>( options =>
     options.UseInMemoryDatabase("webshop")
 );

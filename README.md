@@ -67,7 +67,6 @@ Förutom det stötte jag inte på några särskilda problem mer än felstavninga
 Jag känner att jag har förstått helheten en del och jag tyckte det var väldigt smidigt och lätt att förstå till exemepel View-delen. Jag hade lite problem ett tag med att förstå kopplingen med mock och productrepositoryt men jag fick googla lite och kolla igenom Jannes video så tillslut förstod jag. Samma sak var det med interface för productrepositoryt då jag inte jobbat något speciellt med interface.
 Controller-delen känner jag mig också relativt säker på med det jag jobbat med dem.
 
-
 ## Installera och starta projektet
 
 Här nedan kommer beskrivning för dels hur du installerar men också hur du startar projektet på din dator.
@@ -77,6 +76,8 @@ Här nedan kommer beskrivning för dels hur du installerar men också hur du sta
 
 För att installera projektet hämtar du ner mappen innehållandes alla filer från GitHub. Detta gör du genom att klicka på den gröna "Code" knappen uppe till höger och sedan på "Download ZIP" längst ner i listan.
 Efter det extraherar du allt innehåll från den nedladdade ZIP-filen. Därefter kan du antingen öppna filen med din kodredigerare och starta upp applikationen därifrån, eller lokalisera via din dators terminal till projektets rot-mapp.
+
+OBS, för att kunna köra programmet krävs ASP.NET Core Runtime 11
 
 ### Starta projektet
 För att starta projektet lokaliserar du så att du står i projektets rotmapp. Sedan anger du dotnet run eller watch för att starta projektet. Run används för att starta upp och använda det och watch för att automatiskt uppdatera din lokala server vid varje förändring som sparas i projektet.

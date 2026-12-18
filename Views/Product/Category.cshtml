@@ -1,7 +1,21 @@
 @{
-    ViewData["Title"] = "Stolar";
+    ViewData["Title"] = ViewData["Category"];
+    @model IEnumerable<Product>
 }
 
-<h1>Stolar</h1>
-<a href="/Product">Till alla produkter</a>
-<partial name="_ProductCategoryList" />
+<!--En if-sats som kontrollerar om kategorin inte innehåller produkter och visar isåfall ett felmeddelande
+annars visas kategorisidan-->
+@if (!Model.Any())
+{
+    <h1>Kategorin finns inte</h1>
+    <a asp-controller="Product" asp-action="Index" class="product-categories-back-to-index">Till alla produkter</a>
+}
+else
+{
+    <!--HTML-strukturen för varje kategorisida-->
+    <h1>@ViewData["Category"]</h1>
+
+    <a asp-controller="Product" asp-action="Index" class="product-categories-back-to-index">Till alla produkter</a>
+
+    <partial name="_ProductCategoryList" model="Model" />
+}

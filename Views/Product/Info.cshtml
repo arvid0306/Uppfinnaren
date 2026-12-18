@@ -1,17 +1,28 @@
 @model Product
 
-<!--HTML strukturen på varje enskild produkts sida-->
+<!--En if-sats som kontrollerar om modellen innehåller någon produkt, gör den inte det så visas ett felmeddelande
+annars visas produktens info-sida-->
+@if (Model is null)
+{
+    <h1>Produkten finns inte</h1>
+    <a asp-controller="Product" asp-action="Index" class="product-categories-back-to-index">Till alla produkter</a>
+}
 
-<!--Taggarna för att skapa pilen på produktsidan-->
-<a href="/Product" class="to-product-button">
-    <span></span>
-    <span></span>
-    <span></span>
-    <span></span>
-</a>
-<!--Innehållet för varje enskild produkt-->
-<div class="product-site">
-    <img src="~/img/@(Model.ProductId).jpg" alt="En bild på @Model.Name">
-    <p>@Model.Name</p>
-    <p>@Model.Description</p>
-</div>
+else
+{
+    <!--HTML strukturen på varje enskild produkts sida-->
+
+    <!--Taggarna för att skapa pilen på produktsidan-->
+    <a asp-controller="Product" asp-action="Index" class="to-product-button">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </a>
+    <!--Innehållet för varje enskild produkt-->
+    <div class="product-site">
+        <img src="~/img/@(Model.ProductId).jpg" alt="En bild på @Model.Name">
+        <p>@Model.Name</p>
+        <p>@Model.Description</p>
+    </div>
+}

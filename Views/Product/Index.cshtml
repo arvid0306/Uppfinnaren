@@ -6,10 +6,12 @@
 
 <!--HTML strukturen för indexsidan för produktsidan-->
 <h1>Produkter</h1>
-<p>Välj kategori:</p>
-<a asp-controller="Product" asp-action="Category" asp-route-id="Chair">Stolar</a>
-<a asp-controller="Product" asp-action="Category" asp-route-id="Table">Bord</a>
-<a asp-controller="Product" asp-action="Category" asp-route-id="Storage">Förvaring</a>
-<a asp-controller="Product" asp-action="Category" asp-route-id="Other">Övrigt</a>
+<div class="categories">
+    <p>Välj kategori:</p>
+    <a asp-controller="Product" asp-action="Category" asp-route-id="Stolar">Stolar</a>
+    <a asp-controller="Product" asp-action="Category" asp-route-id="Bord">Bord</a>
+    <a asp-controller="Product" asp-action="Category" asp-route-id="Förvaring">Förvaring</a>
+    <a asp-controller="Product" asp-action="Category" asp-route-id="Övrigt">Övrigt</a>
+</div>
 
 <partial name="_ProductCategoryList" />
